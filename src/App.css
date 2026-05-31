@@ -1,0 +1,248 @@
+.menu-app {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  background-color: var(--kion-bg);
+  background-image: url('/texture.webp');
+  background-repeat: repeat;
+  background-size: 420px;
+  background-position: center top;
+  background-attachment: fixed;
+}
+
+.menu-app::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 20, 20, 0.82) 0%,
+    rgba(20, 20, 20, 0.78) 50%,
+    rgba(20, 20, 20, 0.86) 100%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.menu-sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 48px;
+  background: var(--kion-sidebar);
+  background-image: repeating-linear-gradient(
+    -12deg,
+    transparent,
+    transparent 8px,
+    rgba(0, 0, 0, 0.5) 8px,
+    rgba(0, 0, 0, 0.5) 14px
+  );
+  z-index: 10;
+}
+
+.menu-shell {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem 4rem;
+  padding-left: calc(48px + 2rem);
+}
+
+.menu-header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.menu-header__glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 280px;
+  height: 120px;
+  background: radial-gradient(ellipse, var(--kion-red-glow) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.menu-header__title {
+  color: var(--kion-red);
+  position: relative;
+}
+
+.menu-header__subtitle {
+  color: var(--kion-gold-muted);
+  margin-top: 0.75rem;
+}
+
+.menu-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 0.75rem 0;
+  margin-bottom: 2rem;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 20, 20, 0.98) 0%,
+    rgba(20, 20, 20, 0.85) 80%,
+    transparent 100%
+  );
+  backdrop-filter: blur(12px);
+}
+
+.menu-nav__list {
+  padding: 0.25rem;
+}
+
+.menu-nav__btn {
+  position: relative;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  color: var(--kion-text-muted);
+  transition: color 0.25s ease;
+  overflow: hidden;
+}
+
+.menu-nav__btn:hover {
+  color: var(--kion-text);
+}
+
+.menu-nav__btn--active {
+  color: var(--kion-text);
+}
+
+.menu-nav__indicator {
+  position: absolute;
+  inset: 0;
+  background: rgba(227, 24, 55, 0.15);
+  border: 1px solid rgba(227, 24, 55, 0.4);
+  border-radius: 999px;
+  z-index: -1;
+}
+
+.menu-main {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.menu-section {
+  scroll-margin-top: 5rem;
+}
+
+.menu-section__header {
+  margin-bottom: 1.5rem;
+}
+
+.menu-section__line {
+  width: 48px;
+  height: 3px;
+  background: var(--kion-red);
+  border-radius: 2px;
+  transform-origin: left;
+  margin-bottom: 0.25rem;
+}
+
+.menu-section__desc {
+  color: var(--kion-gold-muted);
+  max-width: 640px;
+}
+
+.menu-section__items {
+  border-top: 1px solid var(--kion-border);
+}
+
+.menu-item {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--kion-border);
+  transition: background 0.25s ease;
+  cursor: default;
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.menu-item--highlight {
+  background: rgba(227, 24, 55, 0.04);
+}
+
+.menu-item--highlight:hover {
+  background: rgba(227, 24, 55, 0.08);
+}
+
+.menu-item__row {
+  width: 100%;
+}
+
+.menu-item__content {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.menu-item__content h3 {
+  color: var(--kion-text);
+}
+
+.menu-item__content p {
+  color: var(--kion-text-muted);
+}
+
+.menu-item__price {
+  color: var(--kion-text);
+  flex-shrink: 0;
+  padding-top: 0.1rem;
+}
+
+.menu-item__variants {
+  margin-top: 0.25rem;
+}
+
+.menu-footer {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--kion-border);
+  text-align: center;
+}
+
+.menu-footer p {
+  color: var(--kion-text-muted);
+}
+
+@media (max-width: 768px) {
+  .menu-sidebar {
+    width: 24px;
+  }
+
+  .menu-shell {
+    padding: 2rem 1.25rem 3rem;
+    padding-left: calc(24px + 1.25rem);
+  }
+
+  .menu-nav__btn {
+    padding: 0.4rem 0.75rem;
+  }
+
+  .menu-item__row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .menu-item__price {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .menu-main {
+    gap: 2.5rem;
+  }
+}
