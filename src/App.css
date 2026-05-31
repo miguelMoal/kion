@@ -166,14 +166,6 @@
   background: rgba(255, 255, 255, 0.02);
 }
 
-.menu-item--highlight {
-  background: rgba(227, 24, 55, 0.04);
-}
-
-.menu-item--highlight:hover {
-  background: rgba(227, 24, 55, 0.08);
-}
-
 .menu-item__row {
   width: 100%;
 }

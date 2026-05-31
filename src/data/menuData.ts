@@ -9,7 +9,6 @@ export interface MenuItem {
   description?: string
   price?: number
   prices?: PriceOption[]
-  highlight?: boolean
 }
 
 export interface MenuSection {
@@ -193,28 +192,19 @@ export const menuSections: MenuSection[] = [
         name: 'Salmón Teriyaki',
         description: 'Filete de salmón glaseado con salsa teriyaki casera',
         price: 245,
-        highlight: true,
       },
-      {
-        id: 'teppanyaki-mixto',
-        name: 'Teppanyaki Mixto',
-        description: 'Combinación de res, pollo y camarón',
-        price: 285,
-      },
-    ],
-  },
-  {
-    id: 'platillos',
-    title: 'Platillos',
-    description: 'Especialidades de la casa con sabores únicos.',
-    items: [
       {
         id: 'mongoliana-res',
         name: 'Mongoliana de Res',
         description:
           'Platillo tradicional de Taiwán con puntas de res salteadas, vegetales, fideos y picante gochujang. Sabor especial',
         price: 185,
-        highlight: true,
+      },
+      {
+        id: 'teppanyaki-mixto',
+        name: 'Teppanyaki Mixto',
+        description: 'Combinación de res, pollo y camarón',
+        price: 285,
       },
     ],
   },
@@ -252,7 +242,6 @@ export const menuSections: MenuSection[] = [
         name: 'Rollo Ebi Maki',
         description: 'Camarón tempura, aguacate y salsa especial',
         price: 168,
-        highlight: true,
       },
       {
         id: 'rollo-dragon',
@@ -271,7 +260,6 @@ export const menuSections: MenuSection[] = [
         name: 'Especial 4×8',
         description: '4 piezas de 8 rollos diferentes a elegir',
         price: 560,
-        highlight: true,
       },
       {
         id: 'especial-2-personas',
@@ -279,7 +267,6 @@ export const menuSections: MenuSection[] = [
         description:
           '4 piezas de 4 rollos diferentes: Furai, Jalapeño, Philadelphia y California',
         price: 280,
-        highlight: true,
       },
     ],
   },

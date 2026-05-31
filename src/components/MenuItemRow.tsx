@@ -12,7 +12,7 @@ interface MenuItemRowProps {
 export function MenuItemRow({ item, index }: MenuItemRowProps) {
   return (
     <motion.div
-      className={`menu-item${item.highlight ? ' menu-item--highlight' : ''}`}
+      className="menu-item"
       initial={{ opacity: 0, x: -24 }}
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, margin: '-40px' }}
