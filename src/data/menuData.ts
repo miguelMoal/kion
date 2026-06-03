@@ -52,11 +52,6 @@ export const menuSections: MenuSection[] = [
         name: 'Kushiage de camarón con salsa de chile dulce y queso crema (2 pz)',
         price: 79,
       },
-      {
-        id: 'kushiage-pollo',
-        name: 'Kushiage de pollo con salsa kushiage (2 pz)',
-        price: 156,
-      },
     ],
   },
   {
@@ -145,41 +140,15 @@ export const menuSections: MenuSection[] = [
     ],
   },
   {
-    id: 'ensaladas',
-    title: 'Ensaladas',
-    description: 'Frescas y ligeras para acompañar tu experiencia.',
+    id: 'platillos-fuertes',
+    title: 'Platillos Fuertes',
+    description: 'Platillos de la casa para disfrutar con calma.',
     items: [
       {
-        id: 'ensalada-verde',
-        name: 'Ensalada Verde',
-        description: 'Lechugas frescas, pepino, zanahoria y aderezo oriental',
-        price: 89,
-      },
-      {
-        id: 'ensalada-kion',
-        name: 'Ensalada KION',
-        description: 'Mix de lechugas, aguacate, mango, almendras y vinagreta de jengibre',
-        price: 115,
-      },
-    ],
-  },
-  {
-    id: 'teppanyaki',
-    title: 'Teppanyaki',
-    description:
-      'Todos nuestros platillos teppanyaki incluyen verduras a la plancha, porción de yakimeshi y la proteína de tu elección.',
-    items: [
-      {
-        id: 'teppanyaki-pollo',
-        name: 'Pollo Teppanyaki',
-        description: 'Pechuga a la plancha con salsa teriyaki',
-        price: 195,
-      },
-      {
-        id: 'teppanyaki-camaron',
-        name: 'Camarón Teppanyaki',
-        description: 'Camarones salteados con mantequilla y ajo',
-        price: 255,
+        id: 'kushiage-pollo',
+        name: 'Kushiage de pollo con salsa kushiage (2 pz)',
+        description: 'Acompañado de chop suey de verduras',
+        price: 156,
       },
       {
         id: 'salmon-teriyaki',
@@ -193,12 +162,6 @@ export const menuSections: MenuSection[] = [
         description:
           'Platillo tradicional de Taiwán con puntas de res salteadas, vegetales, fideos y picante gochujang. Sabor especial',
         price: 185,
-      },
-      {
-        id: 'teppanyaki-mixto',
-        name: 'Teppanyaki Mixto',
-        description: 'Combinación de res, pollo y camarón',
-        price: 285,
       },
     ],
   },
