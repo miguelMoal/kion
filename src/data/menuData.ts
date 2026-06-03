@@ -215,7 +215,7 @@ export const menuSections: MenuSection[] = [
         name: 'Kushiage de Pollo',
         description:
           '2 ricas brochetas de pollo rellenas de queso crema y empanizadas con panko, acompañadas de chop suey de vegetales',
-        price: 170,
+        price: 156,
       },
       {
         id: 'chow-mein',
