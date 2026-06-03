@@ -176,12 +176,6 @@ export const menuSections: MenuSection[] = [
         price: 195,
       },
       {
-        id: 'teppanyaki-res',
-        name: 'Filete de Res Teppanyaki',
-        description: 'Corte premium sellado a la plancha',
-        price: 265,
-      },
-      {
         id: 'teppanyaki-camaron',
         name: 'Camarón Teppanyaki',
         description: 'Camarones salteados con mantequilla y ajo',
