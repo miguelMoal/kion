@@ -85,16 +85,37 @@ export const menuSections: MenuSection[] = [
         ],
       },
       {
-        id: 'sopa-miso',
-        name: 'Sopa Miso',
-        description: 'Tradicional sopa japonesa con tofu, cebollín y algas wakame',
-        price: 75,
-      },
-      {
         id: 'onigiri',
         name: 'Onigiri (5 piezas)',
         description:
           'Deliciosas bolitas de arroz rellenas con queso crema y camarón empanizados con panko y salsa de chile dulce y ajonjolí tostado',
+        price: 75,
+      },
+    ],
+  },
+  {
+    id: 'sopas',
+    title: 'Sopas',
+    items: [
+      {
+        id: 'ramen',
+        name: 'Ramen',
+        description:
+          'Tradicional sopa ramen con fideos, huevo, naruto de pescado, tofu, cebollín y costilla de cerdo con un sabor único de nuestro restaurante',
+        price: 196,
+      },
+      {
+        id: 'ramen-mariscos-picante',
+        name: 'Ramen de mariscos picante',
+        description:
+          'Una creación de nuestro chef con ingredientes japoneses que sale de lo tradicional sin cambiar su sabor oriental. Con camarones, pescado, pulpo, mejillones y surimi',
+        price: 230,
+      },
+      {
+        id: 'sopa-miso',
+        name: 'Sopa Miso',
+        description:
+          'Tradicional sopa japonesa con tofu, cebollín, algas marinas y fideos vermicelli',
         price: 75,
       },
     ],
