@@ -18,8 +18,6 @@ export interface MenuSection {
   items: MenuItem[]
 }
 
-const SIDE_PRICE = 55
-
 export const menuSections: MenuSection[] = [
   {
     id: 'aperitivos',
@@ -87,18 +85,6 @@ export const menuSections: MenuSection[] = [
         ],
       },
       {
-        id: 'arroz-gohan',
-        name: 'Arroz Gohan',
-        description: 'Guarnición de arroz blanco al vapor',
-        price: SIDE_PRICE,
-      },
-      {
-        id: 'porcion-yakimeshi',
-        name: 'Porción de Yakimeshi',
-        description: 'Guarnición de arroz frito con vegetales',
-        price: SIDE_PRICE,
-      },
-      {
         id: 'sopa-miso',
         name: 'Sopa Miso',
         description: 'Tradicional sopa japonesa con tofu, cebollín y algas wakame',
@@ -142,18 +128,37 @@ export const menuSections: MenuSection[] = [
   {
     id: 'platillos-fuertes',
     title: 'Platillos Fuertes',
-    description: 'Platillos de la casa para disfrutar con calma.',
     items: [
       {
-        id: 'kushiage-pollo',
-        name: 'Kushiage de pollo con salsa kushiage (2 pz)',
-        description: 'Acompañado de chop suey de verduras',
-        price: 156,
+        id: 'teppanyaki',
+        name: 'Teppanyaki',
+        description:
+          'Nuestro popular platillo con teppanyaki de verduras, yakimeshi de vegetales y la proteína de su preferencia',
+        prices: [
+          { label: 'Pollo', price: 183 },
+          { label: 'Camarón', price: 256 },
+          { label: 'Ryb Eye', price: 276 },
+          { label: 'Mixto', price: 256 },
+        ],
+      },
+      {
+        id: 'cerdo-pollo-agripicante',
+        name: 'Cerdo o pollo Agripicante',
+        description: 'Acompañado con arroz gohan, cacahuate y chile de árbol',
+        price: 145,
+      },
+      {
+        id: 'pechuga-teriyaki',
+        name: 'Pechuga Teriyaki',
+        description:
+          'Pechuga previamente marinada a la plancha con salsa teriyaki, acompañada de arroz gohan y teppanyaki de verduras',
+        price: 178,
       },
       {
         id: 'salmon-teriyaki',
         name: 'Salmón Teriyaki',
-        description: 'Filete de salmón glaseado con salsa teriyaki casera',
+        description:
+          'Filete de salmón acompañado de arroz gohan y teppanyaki de verduras, bañado en salsa teriyaki y furikake',
         price: 245,
       },
       {
@@ -162,6 +167,55 @@ export const menuSections: MenuSection[] = [
         description:
           'Platillo tradicional de Taiwán con puntas de res salteadas, vegetales, fideos y picante gochujang. Sabor especial',
         price: 185,
+      },
+      {
+        id: 'okonomiyaki',
+        name: 'Okonomiyaki',
+        description:
+          'Platillo tradicional cocido a la plancha con verduras mixtas, carne de res, pollo y camarón, tiras de tocino, salsa de anguila y mayonesa picante',
+        price: 230,
+      },
+      {
+        id: 'pad-thai-camaron',
+        name: 'Pad Thai de Camarón',
+        description:
+          'Camarones salteados con verduras mixtas, noodles y cebollín, con una salsa agridulce de tamarindo, huevo y limón',
+        price: 185,
+      },
+      {
+        id: 'pollo-salsa-curry',
+        name: 'Pollo en Salsa Curry',
+        description:
+          'Pechuga de pollo salteada y marinada en ajo y jengibre con verduras y un delicioso curry rojo picante, acompañado con arroz gohan',
+        price: 170,
+      },
+      {
+        id: 'kushiage-pollo',
+        name: 'Kushiage de Pollo',
+        description:
+          '2 ricas brochetas de pollo rellenas de queso crema y empanizadas con panko, acompañadas de chop suey de vegetales',
+        price: 170,
+      },
+      {
+        id: 'chow-mein',
+        name: 'Chow mein',
+        description: 'Platillo tradicional chino con pechuga de pollo, vegetales y tallarines',
+        prices: [
+          { label: 'Pollo', price: 170 },
+          { label: 'Ryb Eye', price: 245 },
+        ],
+      },
+      {
+        id: 'guarnicion-gohan',
+        name: 'Guarnición de arroz gohan',
+        description: 'Arroz jazmín al vapor ideal para acompañar sus platillos',
+        price: 45,
+      },
+      {
+        id: 'guarnicion-yakimeshi',
+        name: 'Guarnición de arroz yakimeshi',
+        description: 'Vegetales y arroz frito japonés',
+        price: 65,
       },
     ],
   },
