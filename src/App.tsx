@@ -9,8 +9,6 @@ import './App.css'
 function App() {
   return (
     <div className="menu-app">
-      <aside className="menu-sidebar" aria-hidden="true" />
-
       <Flex className="menu-shell">
         <motion.header
           className="menu-header"

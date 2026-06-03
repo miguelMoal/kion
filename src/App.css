@@ -24,23 +24,6 @@
   z-index: 0;
 }
 
-.menu-sidebar {
-  position: fixed;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 48px;
-  background: var(--kion-sidebar);
-  background-image: repeating-linear-gradient(
-    -12deg,
-    transparent,
-    transparent 8px,
-    rgba(0, 0, 0, 0.12) 8px,
-    rgba(0, 0, 0, 0.12) 14px
-  );
-  z-index: 10;
-}
-
 .menu-shell {
   position: relative;
   z-index: 1;
@@ -48,7 +31,6 @@
   max-width: 900px;
   margin: 0 auto;
   padding: 3rem 2rem 4rem;
-  padding-left: calc(48px + 2rem);
 }
 
 .menu-header {
@@ -210,13 +192,8 @@
 }
 
 @media (max-width: 768px) {
-  .menu-sidebar {
-    width: 24px;
-  }
-
   .menu-shell {
     padding: 2rem 1.25rem 3rem;
-    padding-left: calc(24px + 1.25rem);
   }
 
   .menu-nav__btn {
