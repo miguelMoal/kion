@@ -36,7 +36,6 @@ const variantStyles: Record<TextVariant, CSSProperties> = {
   detail: {
     fontSize: '0.85rem',
     lineHeight: 1.45,
-    opacity: 0.75,
   },
   price: {
     fontSize: 'clamp(0.95rem, 2vw, 1.05rem)',

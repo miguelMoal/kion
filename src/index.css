@@ -1,15 +1,16 @@
 :root {
-  --kion-bg: #f8f6f2;
+  --kion-bg: #fdfcf9;
   --kion-bg-elevated: #ffffff;
   --kion-red: #e31837;
   --kion-red-glow: rgba(227, 24, 55, 0.18);
   --kion-gold: #8a6d12;
   --kion-gold-muted: #9a7b0f;
   --kion-text: #1a1a1a;
-  --kion-text-muted: rgba(26, 26, 26, 0.62);
+  --kion-text-muted: rgba(26, 26, 26, 0.72);
+  --kion-text-detail: #3a3a3a;
   --kion-border: rgba(0, 0, 0, 0.1);
-  --kion-overlay: rgba(248, 246, 242, 0.88);
-  --kion-overlay-nav: rgba(248, 246, 242, 0.95);
+  --kion-overlay: rgba(253, 252, 249, 0.94);
+  --kion-overlay-nav: rgba(253, 252, 249, 0.97);
   --kion-hover: rgba(0, 0, 0, 0.03);
   --kion-nav-active-bg: rgba(227, 24, 55, 0.1);
   --kion-nav-active-border: rgba(227, 24, 55, 0.35);
