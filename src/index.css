@@ -1,20 +1,25 @@
 :root {
-  --kion-bg: #0a0a0a;
-  --kion-bg-elevated: #1c1c1c;
+  --kion-bg: #f8f6f2;
+  --kion-bg-elevated: #ffffff;
   --kion-red: #e31837;
-  --kion-red-glow: rgba(227, 24, 55, 0.35);
-  --kion-gold: #c9a227;
-  --kion-gold-muted: rgba(201, 162, 39, 0.85);
-  --kion-text: #f5f5f5;
-  --kion-text-muted: rgba(245, 245, 245, 0.65);
-  --kion-border: rgba(255, 255, 255, 0.08);
-  --kion-sidebar: #2a2a2a;
+  --kion-red-glow: rgba(227, 24, 55, 0.18);
+  --kion-gold: #8a6d12;
+  --kion-gold-muted: #9a7b0f;
+  --kion-text: #1a1a1a;
+  --kion-text-muted: rgba(26, 26, 26, 0.62);
+  --kion-border: rgba(0, 0, 0, 0.1);
+  --kion-sidebar: #ebe8e3;
+  --kion-overlay: rgba(248, 246, 242, 0.88);
+  --kion-overlay-nav: rgba(248, 246, 242, 0.95);
+  --kion-hover: rgba(0, 0, 0, 0.03);
+  --kion-nav-active-bg: rgba(227, 24, 55, 0.1);
+  --kion-nav-active-border: rgba(227, 24, 55, 0.35);
 
   --sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
   --heading: 'Segoe UI', system-ui, -apple-system, sans-serif;
 
   font: 16px/145% var(--sans);
-  color-scheme: dark;
+  color-scheme: light;
   color: var(--kion-text);
   background: var(--kion-bg);
   font-synthesis: none;

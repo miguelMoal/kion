@@ -16,9 +16,9 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(10, 10, 10, 0.92) 0%,
-    rgba(10, 10, 10, 0.88) 50%,
-    rgba(10, 10, 10, 0.94) 100%
+    var(--kion-overlay) 0%,
+    rgba(248, 246, 242, 0.82) 50%,
+    var(--kion-overlay) 100%
   );
   pointer-events: none;
   z-index: 0;
@@ -35,8 +35,8 @@
     -12deg,
     transparent,
     transparent 8px,
-    rgba(0, 0, 0, 0.5) 8px,
-    rgba(0, 0, 0, 0.5) 14px
+    rgba(0, 0, 0, 0.12) 8px,
+    rgba(0, 0, 0, 0.12) 14px
   );
   z-index: 10;
 }
@@ -86,8 +86,8 @@
   margin-bottom: 2rem;
   background: linear-gradient(
     180deg,
-    rgba(10, 10, 10, 0.98) 0%,
-    rgba(10, 10, 10, 0.85) 80%,
+    var(--kion-overlay-nav) 0%,
+    rgba(248, 246, 242, 0.8) 80%,
     transparent 100%
   );
   backdrop-filter: blur(12px);
@@ -117,8 +117,8 @@
 .menu-nav__indicator {
   position: absolute;
   inset: 0;
-  background: rgba(227, 24, 55, 0.15);
-  border: 1px solid rgba(227, 24, 55, 0.4);
+  background: var(--kion-nav-active-bg);
+  border: 1px solid var(--kion-nav-active-border);
   border-radius: 999px;
   z-index: -1;
 }
@@ -151,6 +151,10 @@
   max-width: 640px;
 }
 
+.menu-section__header h2 {
+  color: var(--kion-text);
+}
+
 .menu-section__items {
   border-top: 1px solid var(--kion-border);
 }
@@ -163,7 +167,7 @@
 }
 
 .menu-item:hover {
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--kion-hover);
 }
 
 .menu-item__row {
