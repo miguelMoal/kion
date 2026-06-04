@@ -258,20 +258,9 @@ export const menuSections: MenuSection[] = [
       {
         id: "rollo-ebi-maki",
         name: "Rollo Ebi Maki",
-        description: "Camarón tempura, aguacate y salsa especial, con cobertura de aguacate y papa crujiente",
+        description:
+          "Camarón tempura, aguacate y salsa especial, con cobertura de aguacate y papa crujiente",
         price: 168,
-      },
-      {
-        id: "rollo-dragon",
-        name: "Rollo Dragón",
-        description: "Anguila, aguacate y salsa unagi",
-        price: 178,
-      },
-      {
-        id: "rollo-rainbow",
-        name: "Rollo Rainbow",
-        description: "California roll cubierto con variedad de pescados",
-        price: 185,
       },
       {
         id: "especial-4x8",
