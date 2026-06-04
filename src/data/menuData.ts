@@ -320,6 +320,29 @@ export const menuSections: MenuSection[] = [
     ],
   },
   {
+    id: "nigiri",
+    title: "Nigiri (1 pz)",
+    items: [
+      { id: "nigiri-atun", name: "Atún", price: 30 },
+      { id: "nigiri-salmon", name: "Salmón", price: 28 },
+      { id: "nigiri-camaron", name: "Camarón", price: 32 },
+      { id: "nigiri-pulpo", name: "Pulpo", price: 28 },
+      { id: "nigiri-anguila", name: "Anguila", price: 35 },
+    ],
+  },
+  {
+    id: "sashimi",
+    title: "Sashimi",
+    items: [
+      { id: "sashimi-atun", name: "Atún", price: 180 },
+      { id: "sashimi-salmon", name: "Salmón", price: 170 },
+      { id: "sashimi-camaron", name: "Camarón", price: 178 },
+      { id: "sashimi-pulpo", name: "Pulpo", price: 178 },
+      { id: "sashimi-pesca-del-dia", name: "Pesca del día", price: 150 },
+      { id: "sashimi-anguila", name: "Anguila", price: 275 },
+    ],
+  },
+  {
     id: "postres",
     title: "Postres",
     description: "El broche de oro para tu experiencia KION.",
