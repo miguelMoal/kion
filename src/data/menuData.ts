@@ -195,11 +195,14 @@ export const menuSections: MenuSection[] = [
         price: 245,
       },
       {
-        id: 'mongoliana-res',
-        name: 'Mongoliana de Res',
+        id: 'mongoliana',
+        name: 'Mongoliana',
         description:
-          'Platillo tradicional de Taiwán con puntas de res salteadas, vegetales, fideos y picante gochujang. Sabor especial',
-        price: 185,
+          'Platillo tradicional de Taiwán con puntas de res o camarón salteadas, vegetales, fideos y picante gochujang. Sabor especial',
+        prices: [
+          { label: 'Res', price: 185 },
+          { label: 'Camarón', price: 230 },
+        ],
       },
       {
         id: 'okonomiyaki',
@@ -225,10 +228,10 @@ export const menuSections: MenuSection[] = [
       {
         id: 'chow-mein',
         name: 'Chow mein',
-        description: 'Platillo tradicional chino con pechuga de pollo, vegetales y tallarines',
+        description: 'Platillo tradicional chino con pechuga de pollo o camarón, vegetales y tallarines',
         prices: [
-          { label: 'Pollo', price: 170 },
-          { label: 'Ryb Eye', price: 245 },
+          { label: 'Pollo', price: 230 },
+          { label: 'Camarón', price: 230 },
         ],
       },
     ],
