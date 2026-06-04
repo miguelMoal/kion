@@ -263,6 +263,48 @@ export const menuSections: MenuSection[] = [
         price: 168,
       },
       {
+        id: "rollo-futomaki",
+        name: "Futomaki",
+        description:
+          "Rollo con camarones tempura, zanahoria, espinacas blanqueadas, papa crujiente, cobertura de camarones y queso philadelphia",
+        price: 150,
+      },
+      {
+        id: "rollo-spicy-tuna",
+        name: "Spicy Tuna",
+        description:
+          "Atún fresco, mayonesa picante, queso philadelphia, aguacate y especias japonesas. Sabor picante, dulce y salado",
+        price: 157,
+      },
+      {
+        id: "rollo-tempura",
+        name: "Tempura Roll",
+        description:
+          "Rollo tibio. Surimi, queso crema, aguacate, zanahoria y pepino. Suave y crujiente a la vez",
+        price: 157,
+      },
+      {
+        id: "rollo-tampico",
+        name: "Tampico Roll",
+        description:
+          "Ensalada de surimi y especias japonesas con aguacate. Servido con mayonesa picante, salsas y caviar de pez volador",
+        price: 97,
+      },
+      {
+        id: "rollo-unagi",
+        name: "Unagi Maki",
+        description:
+          "Anguila ahumada de la mejor calidad, aguacate, espárragos, pepino y zanahoria. Envuelto en queso crema y anguila. Bañado con salsa de anguila y furikake",
+        price: 279,
+      },
+      {
+        id: "rollo-ebi-shitake",
+        name: "Ebi Shitake",
+        description:
+          "Camarones y shitake. Camarones marinados, shitakes salteados, pepino, espárragos y queso crema con cobertura de camarón y Furikake",
+        price: 185,
+      },
+      {
         id: "especial-4x8",
         name: "Especial 4×8",
         description: "4 piezas de 8 rollos diferentes a elegir",
