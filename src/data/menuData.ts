@@ -209,13 +209,6 @@ export const menuSections: MenuSection[] = [
         price: 230,
       },
       {
-        id: 'pad-thai-camaron',
-        name: 'Pad Thai de Camarón',
-        description:
-          'Camarones salteados con verduras mixtas, noodles y cebollín, con una salsa agridulce de tamarindo, huevo y limón',
-        price: 185,
-      },
-      {
         id: 'pollo-salsa-curry',
         name: 'Pollo en Salsa Curry',
         description:
