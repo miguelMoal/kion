@@ -234,13 +234,13 @@ export const menuSections: MenuSection[] = [
       {
         id: "rollo-california",
         name: "Rollo California",
-        description: "Cangrejo, aguacate y pepino",
+        description: "Cangrejo, aguacate, pepino y caviar de pez volador",
         price: 145,
       },
       {
         id: "rollo-philadelphia",
         name: "Rollo Philadelphia",
-        description: "Salmón, queso crema y aguacate",
+        description: "Salmón, queso crema, aguacate y pepino",
         price: 158,
       },
       {
