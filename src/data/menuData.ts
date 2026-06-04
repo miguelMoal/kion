@@ -85,6 +85,18 @@ export const menuSections: MenuSection[] = [
         ],
       },
       {
+        id: 'guarnicion-gohan',
+        name: 'Guarnición de arroz gohan',
+        description: 'Arroz jazmín al vapor ideal para acompañar sus platillos',
+        price: 45,
+      },
+      {
+        id: 'guarnicion-yakimeshi',
+        name: 'Guarnición de arroz yakimeshi',
+        description: 'Vegetales y arroz frito japonés',
+        price: 65,
+      },
+      {
         id: 'onigiri',
         name: 'Onigiri (5 piezas)',
         description:
@@ -225,18 +237,6 @@ export const menuSections: MenuSection[] = [
           { label: 'Pollo', price: 170 },
           { label: 'Ryb Eye', price: 245 },
         ],
-      },
-      {
-        id: 'guarnicion-gohan',
-        name: 'Guarnición de arroz gohan',
-        description: 'Arroz jazmín al vapor ideal para acompañar sus platillos',
-        price: 45,
-      },
-      {
-        id: 'guarnicion-yakimeshi',
-        name: 'Guarnición de arroz yakimeshi',
-        description: 'Vegetales y arroz frito japonés',
-        price: 65,
       },
     ],
   },
