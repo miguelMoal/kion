@@ -258,7 +258,7 @@ export const menuSections: MenuSection[] = [
       {
         id: "rollo-ebi-maki",
         name: "Rollo Ebi Maki",
-        description: "Camarón tempura, aguacate y salsa especial",
+        description: "Camarón tempura, aguacate y salsa especial, con cobertura de aguacate y papa crujiente",
         price: 168,
       },
       {
