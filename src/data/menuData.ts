@@ -246,7 +246,7 @@ export const menuSections: MenuSection[] = [
       {
         id: "rollo-jalapeno",
         name: "Rollo Jalapeño",
-        description: "Arrachera, jalapeño, plátano frito",
+        description: "Arrachera, jalapeño, queso crema, pepino y plátano frito",
         price: 162,
       },
       {
