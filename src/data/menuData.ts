@@ -307,7 +307,8 @@ export const menuSections: MenuSection[] = [
       {
         id: "especial-4x8",
         name: "Especial 4×8",
-        description: "4 piezas de 8 rollos diferentes a elegir",
+        description:
+          "4 piezas de 8 rollos diferentes con atún, salmón, camarón, surimi, cangrejo y arrachera",
         price: 560,
       },
       {
