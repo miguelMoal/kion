@@ -253,7 +253,7 @@ export const menuSections: MenuSection[] = [
         id: "rollo-furai",
         name: "Rollo Furai",
         description: "Camarón empanizado, queso crema y aguacate",
-        price: 155,
+        price: 173,
       },
       {
         id: "rollo-ebi-maki",
