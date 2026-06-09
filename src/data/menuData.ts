@@ -339,7 +339,6 @@ export const menuSections: MenuSection[] = [
       { id: "sashimi-salmon", name: "Salmón", price: 170 },
       { id: "sashimi-camaron", name: "Camarón", price: 178 },
       { id: "sashimi-pulpo", name: "Pulpo", price: 178 },
-      { id: "sashimi-pesca-del-dia", name: "Pesca del día", price: 150 },
       { id: "sashimi-anguila", name: "Anguila", price: 275 },
     ],
   },
