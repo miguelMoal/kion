@@ -219,7 +219,7 @@ export const menuSections: MenuSection[] = [
         description:
           "Platillo tradicional chino con pechuga de pollo o camarón, vegetales y tallarines",
         prices: [
-          { label: "Pollo", price: 230 },
+          { label: "Pollo", price: 170 },
           { label: "Camarón", price: 230 },
         ],
       },
