@@ -368,12 +368,6 @@ export const menuSections: MenuSection[] = [
         description: "Suave bizcocho bañado en tres leches",
         price: 65,
       },
-      {
-        id: "mochi",
-        name: "Mochi (3 pz)",
-        description: "Delicados bocados de arroz glutinoso rellenos",
-        price: 60,
-      },
     ],
   },
 ];
