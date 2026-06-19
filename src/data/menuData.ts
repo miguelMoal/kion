@@ -153,8 +153,8 @@ export const menuSections: MenuSection[] = [
         id: "alitas",
         name: "Orden de 6 alitas",
         description:
-          "Con papas a la francesa y aderezo ranchero. Salsa BBQ o Mango Habanero",
-        price: 120,
+          "Con papas a la francesa, ensalada y aderezo ranchero. Salsa BBQ o Mango Habanero",
+        price: 130,
       },
     ],
   },
@@ -235,13 +235,13 @@ export const menuSections: MenuSection[] = [
         id: "rollo-california",
         name: "Rollo California",
         description: "Cangrejo, aguacate, pepino y caviar de pez volador",
-        price: 145,
+        price: 186,
       },
       {
         id: "rollo-philadelphia",
         name: "Rollo Philadelphia",
         description: "Salmón, queso crema, aguacate y pepino",
-        price: 158,
+        price: 183,
       },
       {
         id: "rollo-jalapeno",
@@ -274,7 +274,7 @@ export const menuSections: MenuSection[] = [
         name: "Spicy Tuna",
         description:
           "Atún fresco, mayonesa picante, queso philadelphia, aguacate y especias japonesas. Sabor picante, dulce y salado",
-        price: 157,
+        price: 168,
       },
       {
         id: "rollo-tempura",
