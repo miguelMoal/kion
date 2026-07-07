@@ -38,7 +38,7 @@ export const menuSections: MenuSection[] = [
       {
         id: "gyozas-camaron",
         name: "Gyozas de camarón en salsa de mango (4 pz)",
-        price: 85,
+        price: 95,
       },
       {
         id: "kushiage-queso",
@@ -49,6 +49,13 @@ export const menuSections: MenuSection[] = [
         id: "kushiage-camaron",
         name: "Kushiage de camarón con salsa de chile dulce y queso crema (2 pz)",
         price: 79,
+      },
+      {
+        id: "onigiri",
+        name: "Onigiri (5 piezas)",
+        description:
+          "Deliciosas bolitas de arroz rellenas con queso crema y camarón empanizados con panko y salsa de chile dulce y ajonjolí tostado",
+        price: 75,
       },
     ],
   },
@@ -95,13 +102,6 @@ export const menuSections: MenuSection[] = [
         name: "Guarnición de arroz yakimeshi",
         description: "Vegetales y arroz frito japonés",
         price: 65,
-      },
-      {
-        id: "onigiri",
-        name: "Onigiri (5 piezas)",
-        description:
-          "Deliciosas bolitas de arroz rellenas con queso crema y camarón empanizados con panko y salsa de chile dulce y ajonjolí tostado",
-        price: 75,
       },
     ],
   },
@@ -267,7 +267,7 @@ export const menuSections: MenuSection[] = [
         name: "Futomaki",
         description:
           "Rollo con camarones tempura, zanahoria, espinacas blanqueadas, papa crujiente, cobertura de camarones y queso philadelphia",
-        price: 150,
+        price: 182,
       },
       {
         id: "rollo-spicy-tuna",
@@ -316,7 +316,7 @@ export const menuSections: MenuSection[] = [
         name: "Especial para 2 Personas",
         description:
           "4 piezas de 4 rollos diferentes: Furai, Jalapeño, Philadelphia y California",
-        price: 280,
+        price: 300,
       },
     ],
   },
