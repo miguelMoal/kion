@@ -370,6 +370,110 @@ export const menuSections: MenuSection[] = [
       },
     ],
   },
+  {
+    id: "bebidas-con-alcohol",
+    title: "Bebidas con Alcohol",
+    items: [
+      {
+        id: "pina-colada",
+        name: "Piña Colada",
+        description:
+          "Bebida cremosa a base de ron, crema de coco y jugo de piña",
+        price: 95,
+      },
+      {
+        id: "mojito",
+        name: "Mojito",
+        description:
+          "Refrescante combinación de ron, hierbabuena, limón, azúcar y agua mineral",
+        price: 85,
+      },
+      {
+        id: "vampiro",
+        name: "Vampiro",
+        description:
+          "Energética mezcla de vodka, sangrita, jugo de naranja y granadina",
+        price: 90,
+      },
+      {
+        id: "margarita",
+        name: "Margarita",
+        description:
+          "Tequila, licor de naranja y jugo de limón, servida en vaso escarchado",
+        price: 100,
+      },
+      {
+        id: "daiquiri-fresa",
+        name: "Daiquiri de Fresa",
+        description: "Ron, licor de fresa, jugo de limón y fresas naturales",
+        price: 95,
+      },
+      {
+        id: "cuba-libre",
+        name: "Cuba Libre",
+        description:
+          "Clásica mezcla de ron, refresco de cola y un toque de limón",
+        price: 75,
+      },
+      {
+        id: "negroni",
+        name: "Negroni",
+        description:
+          "Ginebra, Campari y vermut rojo, decorado con una rodaja de naranja",
+        price: 120,
+      },
+      {
+        id: "gin-tonic",
+        name: "Gin-tonic",
+        description:
+          "Ginebra de alta calidad con agua tónica y decorado cítrico",
+        price: 105,
+      },
+      {
+        id: "tequila-sunrise",
+        name: "Tequila sunrise",
+        description: "Tequila, jugo de naranja y granadina",
+        price: 95,
+      },
+      {
+        id: "sangria",
+        name: "Sangría",
+        description:
+          "Vino tinto, frutas de temporada y un toque de brandy",
+        price: 90,
+      },
+      {
+        id: "paloma",
+        name: "Paloma",
+        description: "Tequila, refresco de toronja y un toque de sal",
+        price: 80,
+      },
+    ],
+  },
+  {
+    id: "bebidas-sin-alcohol",
+    title: "Bebidas sin Alcohol",
+    items: [
+      {
+        id: "limonada",
+        name: "Limonada",
+        description: "Jugo de limón y agua mineral",
+        price: 45,
+      },
+      {
+        id: "naranjada",
+        name: "Naranjada",
+        description: "Jugo de naranja y agua mineral",
+        price: 45,
+      },
+      {
+        id: "mojito-sin-alcohol",
+        name: "Mojito sin alcohol",
+        description: "Hierbabuena, limón, azúcar y agua mineral",
+        price: 50,
+      },
+    ],
+  },
 ];
 
 export function formatPrice(price: number): string {
