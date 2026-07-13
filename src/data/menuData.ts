@@ -234,7 +234,7 @@ export const menuSections: MenuSection[] = [
       {
         id: "rollo-california",
         name: "Rollo California",
-        description: "Cangrejo, aguacate, pepino y caviar de pez volador",
+        description: "Cangrejo, queso crema, aguacate, pepino y caviar de pez volador",
         price: 186,
       },
       {
@@ -288,7 +288,7 @@ export const menuSections: MenuSection[] = [
         name: "Tampico Roll",
         description:
           "Ensalada de surimi y especias japonesas con aguacate. Servido con mayonesa picante, salsas y caviar de pez volador",
-        price: 97,
+        price: 110,
       },
       {
         id: "rollo-unagi",
@@ -296,6 +296,13 @@ export const menuSections: MenuSection[] = [
         description:
           "Anguila ahumada de la mejor calidad, aguacate, espárragos, pepino y zanahoria. Envuelto en queso crema y anguila. Bañado con salsa de anguila y furikake",
         price: 279,
+      },
+      {
+        id: "rollo-tako-maki",
+        name: "Tako Maki",
+        description:
+          "Pulpo por dentro y fuera, pepino, aguacate, queso crema, papa crujiente y ajonjolí tostado",
+        price: 183,
       },
       {
         id: "rollo-ebi-shitake",
