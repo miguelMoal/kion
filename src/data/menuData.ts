@@ -308,7 +308,7 @@ export const menuSections: MenuSection[] = [
         id: "rollo-ebi-shitake",
         name: "Ebi Shitake",
         description:
-          "Camarones y shitake. Camarones marinados, shitakes salteados, pepino, espárragos y queso crema con cobertura de camarón y Furikake",
+          "Camarones y shitake. Camarones marinados, shitakes salteados, pepino y queso crema con cobertura de camarón y Furikake",
         price: 185,
       },
       {
