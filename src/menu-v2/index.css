@@ -1,0 +1,19 @@
+:root {
+  --paper: #fff2df;
+  --accent: #f07051;
+  --line: #f8cfaa30;
+  --serif: "Times New Roman", serif;
+  background: #100d0c;
+  color: var(--paper);
+  color-scheme: dark;
+  font: 16px/1.5 "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, dl, dd { margin: 0 }
+a, button { color: inherit; text-decoration: none }
+button { font: inherit; background: none; border: none; cursor: pointer }
+img { display: block }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px }
+@media (prefers-reduced-motion: no-preference) {
+  html, nav div { scroll-behavior: smooth }
+}
