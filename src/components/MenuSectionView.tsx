@@ -1,8 +1,12 @@
-import { motion } from 'framer-motion'
-import { Flex } from './Flex'
-import { Text } from './Text'
-import { MenuItemRow } from './MenuItemRow'
 import type { MenuSection } from '../data/menuData'
+import { MenuItemRow } from './MenuItemRow'
+
+// Positions in the four-column, three-row image sheet.
+const artwork: Record<string, number> = {
+  aperitivos: 0, 'aperitivos-especiales': 1, sopas: 2, snacks: 3,
+  'platillos-fuertes': 4, rollos: 5, nigiri: 6, sashimi: 7,
+  postres: 8, 'bebidas-con-alcohol': 9, 'bebidas-sin-alcohol': 10,
+}
 
 interface MenuSectionViewProps {
   section: MenuSection
@@ -10,37 +14,22 @@ interface MenuSectionViewProps {
 }
 
 export function MenuSectionView({ section, sectionIndex }: MenuSectionViewProps) {
+  const cell = artwork[section.id]
   return (
-    <motion.section
-      id={section.id}
-      className="menu-section"
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-80px' }}
-      transition={{ duration: 0.6, delay: sectionIndex * 0.05, ease: [0.22, 1, 0.36, 1] }}
-    >
-      <Flex gap="0.75rem" className="menu-section__header">
-        <motion.div
-          className="menu-section__line"
-          initial={{ scaleX: 0 }}
-          whileInView={{ scaleX: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-        />
-        <Text variant="section" as="h2">
-          {section.title}
-        </Text>
-        {section.description && (
-          <Text variant="description" as="p" className="menu-section__desc">
-            {section.description}
-          </Text>
+    <section id={section.id}>
+      <header>
+        {cell !== undefined && (
+          <div className="dish" aria-hidden="true" style={{
+            backgroundPosition: ((cell % 4) * 100 / 3) + '% ' + Math.floor(cell / 4) * 50 + '%',
+          }} />
         )}
-      </Flex>
-      <Flex gap="0" className="menu-section__items">
-        {section.items.map((item, index) => (
-          <MenuItemRow key={item.id} item={item} index={index} />
-        ))}
-      </Flex>
-    </motion.section>
+        <small>{String(sectionIndex + 1).padStart(2, '0')}</small>
+        <h2>{section.title}</h2>
+        {section.description && <p>{section.description}</p>}
+      </header>
+      <div>
+        {section.items.map(item => <MenuItemRow key={item.id} item={item} />)}
+      </div>
+    </section>
   )
 }

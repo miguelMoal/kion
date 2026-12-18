@@ -1,56 +1,52 @@
-import { motion } from 'framer-motion'
-import { Flex } from './components/Flex'
-import { Text } from './components/Text'
 import { MenuNav } from './components/MenuNav'
 import { MenuSectionView } from './components/MenuSectionView'
 import { menuSections } from './data/menuData'
 import './App.css'
 
-function App() {
+function Cover() {
   return (
-    <div className="menu-app">
-      <Flex className="menu-shell">
-        <motion.header
-          className="menu-header"
-          initial={{ opacity: 0, y: -30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <motion.div
-            className="menu-header__glow"
-            animate={{ opacity: [0.4, 0.7, 0.4] }}
-            transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
-          />
-          <Text variant="title" as="h1" className="menu-header__title">
-            Menú KION
-          </Text>
-          <Text variant="description" as="p" className="menu-header__subtitle">
-            Sabores japoneses con alma única
-          </Text>
-        </motion.header>
-
-        <MenuNav sections={menuSections} />
-
-        <main className="menu-main">
-          {menuSections.map((section, index) => (
-            <MenuSectionView key={section.id} section={section} sectionIndex={index} />
-          ))}
-        </main>
-
-        <motion.footer
-          className="menu-footer"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-        >
-          <Text variant="detail" as="p">
-            Precios en pesos mexicanos · IVA incluido
-          </Text>
-        </motion.footer>
-      </Flex>
-    </div>
+    <header id="inicio" className="cover">
+      <div className="scene">
+        <div className="masthead">
+          <div className="brand"><img src="/sello.svg" alt="" /> KION</div>
+          <a href="#carta">Menú <span className="lines" /></a>
+        </div>
+        <div className="art">
+          <h1>KION</h1>
+          <div className="roll">
+            <img src="/rollo.webp" fetchPriority="high" alt="Rollo de salmón, aguacate y pepino" />
+          </div>
+          <div className="seeds" aria-hidden="true">
+            {Array.from({ length: 22 }, (_, i) => (
+              <i key={i} style={{
+                left: (i * 37 + 9) % 100 + '%',
+                top: (i * 53 + 7) % 100 + '%',
+                rotate: i * 47 + 'deg',
+                animationDelay: -i * .73 + 's',
+              }} />
+            ))}
+          </div>
+        </div>
+        <div className="intro">
+          <p>Sabores japoneses<br /><em>con alma única.</em></p>
+          <a href="#carta">Ver la carta <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </header>
   )
 }
 
-export default App
+export default function App() {
+  return (
+    <>
+      <Cover />
+      <main id="carta" tabIndex={-1}>
+        <MenuNav sections={menuSections} />
+        {menuSections.map((section, index) => (
+          <MenuSectionView key={section.id} section={section} sectionIndex={index} />
+        ))}
+      </main>
+      <footer>Precios en pesos mexicanos · IVA incluido<a href="#inicio">Volver arriba ↑</a></footer>
+    </>
+  )
+}
