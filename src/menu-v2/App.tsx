@@ -8,7 +8,7 @@ function Cover() {
     <header id="inicio" className="cover">
       <div className="scene">
         <div className="masthead">
-          <div className="brand"><img src="/sello.svg" alt="" /> KION</div>
+          <img className="brand" src="/logo.webp" width="512" height="512" alt="KION Sushi Bar" />
           <a href="#carta">Menú <span className="lines" /></a>
         </div>
         <div className="art">

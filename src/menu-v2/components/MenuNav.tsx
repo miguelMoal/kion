@@ -29,7 +29,7 @@ export function MenuNav({ sections }: { sections: MenuSection[] }) {
 
   return (
     <nav aria-label="Categorías">
-      <a href="#inicio" aria-label="Volver a la portada"><img src="/sello.svg" alt="" /></a>
+      <a href="#inicio" aria-label="Volver a la portada"><img src="/logo.webp" alt="" /></a>
       <div ref={list}>
         {sections.map(({ id, title }, index) => (
           <a key={id} href={'#' + id} aria-current={index === active ? 'location' : undefined}>{title}</a>

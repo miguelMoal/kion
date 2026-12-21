@@ -16,14 +16,13 @@
   align-items: center;
   z-index: 1;
 }
-.masthead { top: 5svh; text-shadow: 0 1px 6px #000 }
-.brand, .masthead a, .intro a {
+.masthead { top: 3svh; text-shadow: 0 1px 6px #000 }
+.masthead a, .intro a {
   display: flex;
   gap: 16px;
   align-items: center;
 }
-.brand { font: 24px var(--serif); letter-spacing: .18em; gap: 10px }
-.brand img { width: 36px }
+.brand { width: clamp(72px, 12.5svh, 112px); height: auto }
 .masthead a, .intro a, small, footer a {
   font-size: 12px;
   text-transform: uppercase;
@@ -85,7 +84,8 @@ nav {
   padding: 0 4%;
   gap: 20px;
 }
-nav img { width: 32px }
+nav a:has(img) { flex: none }
+nav img { width: 48px; height: 48px }
 nav div {
   position: relative;
   display: flex;

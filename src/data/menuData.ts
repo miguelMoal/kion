@@ -176,13 +176,6 @@ export const menuSections: MenuSection[] = [
         price: 178,
       },
       {
-        id: "salmon-teriyaki",
-        name: "Salmón Teriyaki",
-        description:
-          "Filete de salmón acompañado de arroz gohan y teppanyaki de verduras, bañado en salsa teriyaki y furikake",
-        price: 245,
-      },
-      {
         id: "mongoliana",
         name: "Mongoliana",
         description:
@@ -191,13 +184,6 @@ export const menuSections: MenuSection[] = [
           { label: "Res", price: 185 },
           { label: "Camarón", price: 230 },
         ],
-      },
-      {
-        id: "okonomiyaki",
-        name: "Okonomiyaki",
-        description:
-          "Platillo tradicional cocido a la plancha con verduras mixtas, carne de res, pollo y camarón, tiras de tocino, salsa de anguila y mayonesa picante",
-        price: 230,
       },
       {
         id: "pollo-salsa-curry",
